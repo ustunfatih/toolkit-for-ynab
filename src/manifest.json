@@ -3,7 +3,7 @@
   "author": "Fatih Ustun",
   "name": "Toolkit for YNAB",
   "description": "UI customizations and tweaks for the web version of YNAB.",
-  "version": "3.20.0",
+  "version": "3.24.0",
   "content_scripts": [
     {
       "matches": ["https://app.youneedabudget.com/*", "https://app.ynab.com/*"],
