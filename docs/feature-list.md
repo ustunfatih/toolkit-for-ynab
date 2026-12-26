@@ -164,6 +164,9 @@ Adds "Overspending" to the budget inspector, which displays the total overspendi
 ## Show Upcoming Transaction Total
 Add the total of upcoming transactions alongside activity for each category.
 
+## Show Upcoming Transaction Total: Color
+Select a custom color for the upcoming transaction totals.
+
 ## Striped Budget Rows
 Shows a light gray background on alternating category rows.
 
@@ -210,6 +213,9 @@ Automatically fill the split transaction payee value, if empty, with the origina
 
 ## Automatically Mark Transaction as Cleared
 Automatically mark transaction as cleared when you enter it manually.
+
+## Automatically Reset Column Widths on Resize
+Automatically resets account register column widths when the browser window width or zoom changes.
 
 ## Bottom Notification Bar
 Move the notification bar to the bottom as an overlay preventing transactions from "jumping around."
